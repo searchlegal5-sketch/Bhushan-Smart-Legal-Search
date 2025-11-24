@@ -1,0 +1,1 @@
+# Bhushan Smart Legal Search This web app helps you search property title and owner details from an uploaded Excel file. ## How to Use 1. Upload your Excel file (.xls/.xlsx) 2. Enter purchaser or owner name in the search panel 3. View the results instantly ## Features - Easy Excel upload - Fast search - Clear display of property and owner details
